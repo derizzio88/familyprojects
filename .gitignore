@@ -1,0 +1,9 @@
+config.json
+seen_jobs.json
+resume_base.docx
+output/
+job_hunter.log
+__pycache__/
+*.pyc
+.venv/
+venv/

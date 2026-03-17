@@ -1,0 +1,121 @@
+{
+  "_comment": "Copy this file to config.json and fill in your values. config.json is gitignored.",
+
+  "anthropic_api_key": "sk-ant-YOUR_KEY_HERE",
+  "serpapi_key": "",
+
+  "schedule": {
+    "run_at": "08:00"
+  },
+
+  "email": {
+    "smtp_host": "smtp.gmail.com",
+    "smtp_port": 587,
+    "from_address": "you@gmail.com",
+    "app_password": "YOUR_GMAIL_APP_PASSWORD",
+    "to_address": "you@gmail.com"
+  },
+
+  "linkedin": {
+    "_comment": "WARNING: Using LinkedIn with a session cookie is against LinkedIn's Terms of Service. Use at your own risk. Obtain li_at by logging into linkedin.com and copying the li_at cookie value from your browser's developer tools.",
+    "li_at_cookie": "",
+    "max_pages": 3,
+    "enabled": false
+  },
+
+  "search_criteria": {
+    "titles": [
+      "Senior Technical Program Manager",
+      "Principal Technical Program Manager",
+      "Director of Technical Program Management",
+      "Senior Program Manager",
+      "Staff Technical Program Manager",
+      "Director of Engineering Operations",
+      "VP of Technical Program Management"
+    ],
+    "location": "Dallas, TX",
+    "remote_ok": true,
+    "keywords": [
+      "TPM", "program manager", "cloud", "AWS", "security", "AI", "ML",
+      "enterprise", "risk governance", "agile", "scrum", "roadmap"
+    ],
+    "excluded_keywords": [
+      "junior", "entry level", "internship", "intern", "associate",
+      "staffing agency", "contract-to-hire"
+    ],
+    "date_posted_days": 7
+  },
+
+  "profile": {
+    "summary": "Senior Technical Program Manager with 20+ years of enterprise program management experience at AWS, Amazon, and AT&T. Specializes in security and risk governance, AI-enabled automation, cloud infrastructure, and large-scale cross-functional program delivery. Based in Dallas, TX; open to remote or hybrid roles.",
+    "top_skills": [
+      "Technical Program Management",
+      "AWS / Cloud Infrastructure",
+      "Security & Risk Governance",
+      "AI/ML Program Delivery",
+      "Cross-functional Leadership",
+      "Agile / Scrum / SAFe",
+      "Executive Stakeholder Management",
+      "OKR / Roadmap Planning",
+      "Incident Management",
+      "Enterprise Architecture"
+    ],
+    "target_compensation": "200000",
+    "target_level": "Senior / Principal / Director"
+  },
+
+  "companies": [
+    {
+      "name": "Greenhouse (Example)",
+      "type": "greenhouse",
+      "board_token": "example-company"
+    },
+    {
+      "name": "Lever (Example)",
+      "type": "lever",
+      "board_token": "example-company"
+    },
+    {
+      "name": "Workday (Example)",
+      "type": "workday",
+      "careers_url": "https://example.wd5.myworkdayjobs.com/careers"
+    },
+    {
+      "name": "Amazon",
+      "type": "custom",
+      "careers_url": "https://www.amazon.jobs/en/search?base_query=technical+program+manager&loc_query=Dallas%2C+Texas%2C+United+States"
+    }
+  ],
+
+  "auto_apply": {
+    "enabled": false,
+    "platforms": ["greenhouse", "lever"],
+    "_comment_platforms": "Supported: greenhouse, lever, linkedin, workday. Workday always results in manual_required.",
+    "form_answers": {
+      "first_name": "Courtney",
+      "last_name": "Haeflinger",
+      "email": "you@email.com",
+      "phone": "555-555-5555",
+      "linkedin_url": "https://www.linkedin.com/in/yourprofile",
+      "github_url": "",
+      "portfolio_url": "",
+      "location_city": "Dallas",
+      "location_state": "TX",
+      "work_authorization": "Yes",
+      "requires_sponsorship": "No",
+      "years_experience": "20",
+      "salary_expectation": "200000",
+      "availability": "2 weeks",
+      "eeo_gender": "Female",
+      "eeo_race": "White",
+      "eeo_veteran": "No",
+      "eeo_disability": "No"
+    }
+  },
+
+  "match_threshold": 65,
+
+  "output_dir": "output",
+  "seen_jobs_file": "seen_jobs.json",
+  "log_file": "job_hunter.log"
+}
